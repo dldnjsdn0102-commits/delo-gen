@@ -1,0 +1,40 @@
+name: DELO gen music (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        required: true
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: gen-music-${{ github.run_id }}
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get specs and source art (private repo, read-only)
+        uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          path: _src
+          sparse-checkout: art
+      - name: Use private art folder, public tools
+        run: rm -rf art && mv _src/art art && rm -rf _src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PROMPT: ${{ inputs.prompt }}
+          MUSIC_MODEL: lyria-3.5
+        run: node tools/gen-music.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nb08-music
+          path: art/mout/
+          retention-days: 14

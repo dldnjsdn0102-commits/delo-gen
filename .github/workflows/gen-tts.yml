@@ -1,0 +1,59 @@
+name: DELO gen tts (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "tts spec file"
+        required: false
+        default: "art/yt/ep1-tts.json"
+      style_mode:
+        required: false
+        default: 'tags'
+      model:
+        description: "tts model (optional)"
+        required: false
+        default: ""
+      only:
+        description: "line ids (optional)"
+        required: false
+        default: ""
+      voice:
+        description: "override voice (optional)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: gen-tts-${{ github.run_id }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get specs and source art (private repo, read-only)
+        uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          path: _src
+          sparse-checkout: art
+      - name: Use private art folder, public tools
+        run: rm -rf art && mv _src/art art && rm -rf _src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: TTS
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SPEC: ${{ inputs.spec }}
+          ONLY: ${{ inputs.only }}
+          TTS_MODEL: ${{ inputs.model }}
+          STYLE_MODE: ${{ inputs.style_mode }}
+        run: node tools/gen-tts.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nb08-tts
+          path: art/tout/
+          retention-days: 14

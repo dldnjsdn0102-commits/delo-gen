@@ -1,0 +1,67 @@
+name: DELO gen videos (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "comma-separated ids (empty = all in spec)"
+        required: false
+        default: ""
+      spec:
+        description: "spec file"
+        required: false
+        default: "art/videos.json"
+      model:
+        description: "model id (empty = spec default)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+concurrency:
+  group: gen-videos-${{ github.run_id }}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get specs and source art (private repo, read-only)
+        uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          path: _src
+          sparse-checkout: art
+      - name: Use private art folder, public tools
+        run: rm -rf art && mv _src/art art && rm -rf _src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ONLY: ${{ inputs.only }}
+          SPEC: ${{ inputs.spec }}
+          MODEL: ${{ inputs.model }}
+          MAX_VIDEOS: "24"
+        run: node tools/gen-videos.mjs
+      - name: Web versions (silent, small, fast start) + poster frames
+        if: always()
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p art/vout/web
+          for f in art/vout/*.mp4; do
+            [ -e "$f" ] || continue
+            b=$(basename "$f" .mp4)
+            ffmpeg -loglevel error -y -i "$f" -an -vf "scale=540:-2" -c:v libx264 -preset veryfast -crf 26 -pix_fmt yuv420p -movflags +faststart "art/vout/web/$b.mp4"
+            ffmpeg -loglevel error -y -i "$f" -an -vf "scale=540:-2" -c:v libvpx-vp9 -b:v 0 -crf 36 -row-mt 1 "art/vout/web/$b.webm"
+            ffmpeg -loglevel error -y -ss 0 -i "$f" -frames:v 1 -vf "scale=540:-2" -q:v 4 "art/vout/web/$b-first.jpg"
+            ffmpeg -loglevel error -y -sseof -0.2 -i "$f" -frames:v 1 -vf "scale=540:-2" -q:v 4 "art/vout/web/$b-last.jpg"
+            ffmpeg -loglevel error -y -i "$f" -vf "fps=1,scale=270:-2,tile=8x1" -frames:v 1 "art/vout/web/$b-strip.jpg"
+          done
+          ls -la art/vout art/vout/web
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: delo-videos
+          path: art/vout
+          retention-days: 14

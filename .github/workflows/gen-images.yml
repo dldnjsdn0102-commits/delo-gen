@@ -1,0 +1,52 @@
+name: DELO gen images (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "ids to generate, comma separated (empty = all)"
+        required: false
+        default: ""
+      spec:
+        description: "prompts file (default art/prompts.json)"
+        required: false
+        default: "art/prompts.json"
+      variants:
+        description: "variants per item"
+        required: false
+        default: "2"
+permissions:
+  contents: read
+concurrency:
+  group: gen-images-${{ github.run_id }}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get specs and source art (private repo, read-only)
+        uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          path: _src
+          sparse-checkout: art
+      - name: Use private art folder, public tools
+        run: rm -rf art && mv _src/art art && rm -rf _src
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_IMAGES: "60"
+          ONLY: ${{ inputs.only }}
+          VARIANTS: ${{ inputs.variants }}
+          SPEC: ${{ inputs.spec }}
+        run: node tools/gen-images.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nb08-art
+          path: art/out/
+          retention-days: 14
