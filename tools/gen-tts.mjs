@@ -6,6 +6,7 @@ const KEY = process.env.GEMINI_API_KEY;
 const SPEC = process.env.SPEC || 'art/yt/ep1-tts.json';
 const OUT = path.resolve('art/tout'); fs.mkdirSync(OUT, { recursive: true });
 const spec = JSON.parse(fs.readFileSync(SPEC, 'utf8'));
+if (process.env.VOICE) { spec.voice = process.env.VOICE; for (const l of spec.lines || []) delete l.voice; } // 목소리 바꿔 듣기(입력값 voice)
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
 if (!KEY) { console.error('GEMINI_API_KEY 없음'); process.exit(1); }
 const log = { tried: [], lines: [] };

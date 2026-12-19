@@ -50,6 +50,7 @@ jobs:
           ONLY: ${{ inputs.only }}
           TTS_MODEL: ${{ inputs.model }}
           STYLE_MODE: ${{ inputs.style_mode }}
+          VOICE: ${{ inputs.voice }}
         run: node tools/gen-tts.mjs
       - uses: actions/upload-artifact@v4
         if: always()
