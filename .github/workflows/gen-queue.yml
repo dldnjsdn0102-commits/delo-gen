@@ -13,6 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: gen-queue
   cancel-in-progress: false
@@ -92,3 +93,11 @@ jobs:
           mkdir -p out && cp -r /tmp/res/. out/
           git add out && git commit -qm "queue: $TODO" && git push -q origin out
           ls -R out | head -50
+      - name: Keep the queue alive (12/20 사장실 — GitHub 10분 예약이 몇 시간씩 밀려서, 끝나면 4분 뒤 스스로 다시 실행. 멈추려면 이 워크플로를 Disable)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 240
+          curl -s -o /dev/null -w "self-dispatch %{http_code}\n" -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/gen-queue.yml/dispatches" -d '{"ref":"main"}'
