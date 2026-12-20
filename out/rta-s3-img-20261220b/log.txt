@@ -1,0 +1,15 @@
+ok s3-c1-calendar 1
+ok s3-c1-calendar 2
+ok s3-c2-two-animals 1
+ok s3-c2-two-animals 2
+ok s3-c3-newyear 1
+ok s3-c3-newyear 2
+ok s3-c4-ipchun 1
+ok s3-c4-ipchun 2
+ok s3-c5-reveal 1
+ok s3-c5-reveal 2
+ok s3-c6-end 1
+ok s3-c6-end 2
+ok s3-cover 1
+ok s3-cover 2
+생성 14 장
