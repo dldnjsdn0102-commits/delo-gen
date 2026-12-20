@@ -1,0 +1,12 @@
+model gemini-omni-1.2-flash | 5 videos | est ~$2.10
+ - ig-g1-title <- art/video-src/ig/g1-title.jpg
+ - ig-g1-horse <- art/video-src/ig/g1-horse.jpg
+ - ig-g1-rooster <- art/video-src/ig/g1-rooster.jpg
+ - ig-g1-pig <- art/video-src/ig/g1-pig.jpg
+ - ig-g1-end <- art/video-src/ig/g1-end.jpg
+ok ig-g1-title 6620273 bytes via file
+ok ig-g1-horse 4931912 bytes via file
+ok ig-g1-rooster 8310470 bytes via file
+ok ig-g1-pig 6923566 bytes via file
+ok ig-g1-end 4518245 bytes via file
+done 5/5
