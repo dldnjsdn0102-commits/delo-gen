@@ -1,0 +1,11 @@
+ok g1-title 1
+ok g1-title 2
+ok g1-horse 1
+ok g1-horse 2
+ok g1-rooster 1
+ok g1-rooster 2
+ok g1-pig 1
+ok g1-pig 2
+ok g1-end 1
+ok g1-end 2
+생성 10 장

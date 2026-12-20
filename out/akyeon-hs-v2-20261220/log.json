@@ -1,0 +1,43 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 0,
+ "at": "2026-12-20T05:37:46.363Z",
+ "log": [
+  {
+   "id": "hs-hero-v2",
+   "v": 1,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'"
+  },
+  {
+   "id": "hs-hero-v2",
+   "v": 2,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'"
+  },
+  {
+   "id": "hs-hero-v2",
+   "v": 3,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'"
+  },
+  {
+   "id": "hs-face-v2",
+   "v": 1,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-face.jpg'"
+  },
+  {
+   "id": "hs-face-v2",
+   "v": 2,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-face.jpg'"
+  },
+  {
+   "id": "hs-face-v2",
+   "v": 3,
+   "ok": false,
+   "err": "ENOENT: no such file or directory, open 'report/img/hs-face.jpg'"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+fail hs-hero-v2 1 ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'
+fail hs-hero-v2 2 ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'
+fail hs-hero-v2 3 ENOENT: no such file or directory, open 'report/img/hs-hero.jpg'
+fail hs-face-v2 1 ENOENT: no such file or directory, open 'report/img/hs-face.jpg'
+fail hs-face-v2 2 ENOENT: no such file or directory, open 'report/img/hs-face.jpg'
+fail hs-face-v2 3 ENOENT: no such file or directory, open 'report/img/hs-face.jpg'
+생성 0 장
