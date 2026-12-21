@@ -1,0 +1,13 @@
+ok delo-on1-s1 1
+ok delo-on1-s1 2
+ok delo-on1-s2 1
+ok delo-on1-s2 2
+ok delo-on1-s3 1
+ok delo-on1-s3 2
+ok delo-on1-s4 1
+ok delo-on1-s4 2
+ok delo-on1-s5 1
+ok delo-on1-s5 2
+ok delo-on1-s6 1
+ok delo-on1-s6 2
+생성 12 장
