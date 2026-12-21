@@ -1,0 +1,7 @@
+ok hs-hero-v2 1
+ok hs-hero-v2 2
+ok hs-hero-v2 3
+ok hs-face-v2 1
+ok hs-face-v2 2
+ok hs-face-v2 3
+생성 6 장
