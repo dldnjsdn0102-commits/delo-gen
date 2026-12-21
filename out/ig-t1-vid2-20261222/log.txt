@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - ig-t1-ox <- art/video-src/ig/t1-ox.jpg
+ - ig-t1-end <- art/video-src/ig/t1-end.jpg
+ok ig-t1-ox 7583267 bytes via file
+FAIL ig-t1-end 429 Your project is temporarily rate-limited to prevent exceeding its monthly spending cap. Please raise your project spend cap or wait before retrying.
+done 1/2
