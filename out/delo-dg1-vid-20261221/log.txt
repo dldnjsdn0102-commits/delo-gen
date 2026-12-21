@@ -1,0 +1,14 @@
+model gemini-omni-1.2-flash | 6 videos | est ~$2.52
+ - ig-delo-dg1-s1 <- art/video-src/ig/delo-dg1-s1.jpg
+ - ig-delo-dg1-s2 <- art/video-src/ig/delo-dg1-s2.jpg
+ - ig-delo-dg1-s3 <- art/video-src/ig/delo-dg1-s3.jpg
+ - ig-delo-dg1-s4 <- art/video-src/ig/delo-dg1-s4.jpg
+ - ig-delo-dg1-s5 <- art/video-src/ig/delo-dg1-s5.jpg
+ - ig-delo-dg1-s6 <- art/video-src/ig/delo-dg1-s6.jpg
+ok ig-delo-dg1-s1 6121111 bytes via file
+ok ig-delo-dg1-s2 7839185 bytes via file
+ok ig-delo-dg1-s3 5205108 bytes via file
+ok ig-delo-dg1-s4 9114314 bytes via file
+ok ig-delo-dg1-s5 6550885 bytes via file
+ok ig-delo-dg1-s6 9365491 bytes via file
+done 6/6
