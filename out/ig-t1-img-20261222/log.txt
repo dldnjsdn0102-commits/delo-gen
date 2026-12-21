@@ -1,0 +1,13 @@
+ok t1-title 1
+ok t1-title 2
+ok t1-rabbit 1
+ok t1-rabbit 2
+ok t1-snake 1
+ok t1-snake 2
+ok t1-ox 1
+ok t1-ox 2
+ok t1-end 1
+ok t1-end 2
+ok t1-cover 1
+ok t1-cover 2
+생성 12 장
