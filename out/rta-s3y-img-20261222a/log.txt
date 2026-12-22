@@ -1,0 +1,25 @@
+fail s3y-c1 1 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+fail s3y-c1 2 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+fail s3y-c5 1 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+fail s3y-c5 2 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+fail s3y-c6 1 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+fail s3y-c6 2 generateContent 429 {
+  "error": {
+    "code": 429,
+    "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje
+생성 0 장

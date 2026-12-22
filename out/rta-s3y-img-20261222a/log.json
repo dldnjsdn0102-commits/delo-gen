@@ -1,0 +1,43 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 0,
+ "at": "2026-12-22T01:21:38.677Z",
+ "log": [
+  {
+   "id": "s3y-c1",
+   "v": 1,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  },
+  {
+   "id": "s3y-c1",
+   "v": 2,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  },
+  {
+   "id": "s3y-c5",
+   "v": 1,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  },
+  {
+   "id": "s3y-c5",
+   "v": 2,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  },
+  {
+   "id": "s3y-c6",
+   "v": 1,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  },
+  {
+   "id": "s3y-c6",
+   "v": 2,
+   "ok": false,
+   "err": "generateContent 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your proje"
+  }
+ ]
+}
