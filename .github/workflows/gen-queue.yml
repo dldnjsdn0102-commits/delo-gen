@@ -37,8 +37,8 @@ jobs:
         run: |
           rm -rf art && mv _src/art art && rm -rf _src
           git fetch origin out:out 2>/dev/null || true
-          # 하루 영상 상한(대표 12/22 비용 절약): 한국시간 하루 움직이는 장면 8개. 넘으면 다음 날까지 대기(FAILED 아님)
-          DAY_MAX=8
+          # 하루 영상 상한(대표 12/22 비용 절약): 한국시간 하루 움직이는 장면 10개(고장 대비용, 평소 채널별 3개라 안 닿음). 넘으면 다음 날까지 대기(FAILED 아님)
+          DAY_MAX=10
           used=0
           if git rev-parse -q --verify out >/dev/null; then
             used=$(git log out --since="$(TZ=Asia/Seoul date +%F)T00:00:00+09:00" --diff-filter=A --name-only --pretty=format: -- 'out/*.mp4' | grep -c '\.mp4$' || true)
@@ -59,7 +59,7 @@ jobs:
           done
           todo=$(echo $todo | tr ' ' '\n' | head -3 | tr '\n' ' ')
           echo "todo=$todo" >> "$GITHUB_OUTPUT"
-          echo "vmax=$(( left < 4 ? left : 4 ))" >> "$GITHUB_OUTPUT"
+          echo "vmax=$(( left < 3 ? left : 3 ))" >> "$GITHUB_OUTPUT"
           echo "new: $todo"
       - uses: actions/setup-node@v4
         if: steps.find.outputs.todo != ''
@@ -94,6 +94,11 @@ jobs:
             esac
             mkdir -p "/tmp/res/$id"
             if [ -z "$tool" ]; then echo "unknown kind '$kind'" > "/tmp/res/$id/FAILED"; continue; fi
+            # 12/22 대표: 멈추는 것보다 처음부터 적게 — 낭비되는 영상 요청은 돈 쓰기 전에 돌려보낸다
+            if [ "$kind" = videos ]; then
+              why=$(jq -r --arg only "$ONLY" '($only|split(",")|map(select(.!=""))) as $o | [.items[]|select(($o|length)==0 or (.id as $i|$o|index($i)))] as $s | if ($s|length)>3 then "장면 요청 \($s|length)개 - 3개까지만" elif ($s|any((.prompt|contains("HARD CUT"))|not)) then "10초에 두 장면 방식이 아님" else "" end' "$SPEC" 2>&1)
+              if [ -n "$why" ]; then echo "$why. nb08-pipeline tools/ig/make_video_request.py 로 다시 만들어 새 id로 넣기(비용 0원)" > "/tmp/res/$id/FAILED"; continue; fi
+            fi
             if node tools/$tool.mjs > "/tmp/res/$id/log.txt" 2>&1 && [ -d "$dir" ]; then
               cp -r "$dir"/. "/tmp/res/$id/"
               echo ok > "/tmp/res/$id/DONE"
