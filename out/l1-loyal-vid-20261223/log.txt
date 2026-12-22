@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - l1-loyal-p1 <- art/video-src/ig/l1-loyal-p1.jpg
+ - l1-loyal-p2 <- art/video-src/ig/l1-loyal-p2.jpg
+ok l1-loyal-p1 7036728 bytes via file
+ok l1-loyal-p2 6803942 bytes via file
+done 2/2
