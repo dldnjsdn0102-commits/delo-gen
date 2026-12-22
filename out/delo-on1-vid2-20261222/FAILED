@@ -1,0 +1,10 @@
+model gemini-omni-1.2-flash | 4 videos | est ~$1.68
+ - ig-delo-on1-c4 <- art/video-src/ig/delo-on1-c4.jpg
+ - ig-delo-on1-c5 <- art/video-src/ig/delo-on1-c5.jpg
+ - ig-delo-on1-c6 <- art/video-src/ig/delo-on1-c6.jpg
+ - ig-delo-on1-c7 <- art/video-src/ig/delo-on1-c7.jpg
+FAIL ig-delo-on1-c4 429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. 
+FAIL ig-delo-on1-c5 429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. 
+FAIL ig-delo-on1-c6 429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. 
+FAIL ig-delo-on1-c7 429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. 
+done 0/4

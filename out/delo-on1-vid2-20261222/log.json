@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ig-delo-on1-c4",
+    "model": "gemini-omni-1.2-flash",
+    "started": "2026-12-22T01:00:46.396Z",
+    "ok": false,
+    "error": "429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+    "errorBody": {
+      "error": {
+        "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+        "code": "too_many_requests"
+      }
+    },
+    "finished": "2026-12-22T01:00:46.747Z"
+  },
+  {
+    "id": "ig-delo-on1-c5",
+    "model": "gemini-omni-1.2-flash",
+    "started": "2026-12-22T01:00:46.748Z",
+    "ok": false,
+    "error": "429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+    "errorBody": {
+      "error": {
+        "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+        "code": "too_many_requests"
+      }
+    },
+    "finished": "2026-12-22T01:00:47.004Z"
+  },
+  {
+    "id": "ig-delo-on1-c6",
+    "model": "gemini-omni-1.2-flash",
+    "started": "2026-12-22T01:00:47.006Z",
+    "ok": false,
+    "error": "429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+    "errorBody": {
+      "error": {
+        "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+        "code": "too_many_requests"
+      }
+    },
+    "finished": "2026-12-22T01:00:47.320Z"
+  },
+  {
+    "id": "ig-delo-on1-c7",
+    "model": "gemini-omni-1.2-flash",
+    "started": "2026-12-22T01:00:47.322Z",
+    "ok": false,
+    "error": "429 Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+    "errorBody": {
+      "error": {
+        "message": "Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Learn more at https://aistudio.google.com/docs/billing#project-spend-caps. ",
+        "code": "too_many_requests"
+      }
+    },
+    "finished": "2026-12-22T01:00:47.640Z"
+  }
+]

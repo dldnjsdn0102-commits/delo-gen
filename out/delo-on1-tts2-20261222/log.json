@@ -1,0 +1,37 @@
+{
+ "tried": [
+  {
+   "m": "gemini-2.5-pro-preview-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Le"
+  },
+  {
+   "m": "gemini-2.5-flash-preview-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Le"
+  },
+  {
+   "m": "gemini-2.5-pro-preview-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Le"
+  },
+  {
+   "m": "gemini-3.1-flash-tts-preview",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Le"
+  },
+  {
+   "m": "gemini-3.8-flash-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Your project has exceeded its monthly spending cap. Please go to AI Studio at https://aistudio.google.com/spend to manage your project spend cap. Le"
+  },
+  {
+   "m": "gemini-3.8-flash-lite-tts",
+   "err": "503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  }
+ ],
+ "lines": [],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": null
+}
