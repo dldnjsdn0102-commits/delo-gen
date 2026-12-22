@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s4d-p1 <- art/video-src/ig/rta-s4d-p1.jpg
+ - rta-s4d-p2 <- art/video-src/ig/rta-s4d-p2.jpg
+ok rta-s4d-p1 5176612 bytes via file
+ok rta-s4d-p2 4953983 bytes via file
+done 2/2
