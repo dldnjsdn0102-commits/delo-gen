@@ -1,0 +1,4 @@
+model gemini-omni-1.2-flash | 1 videos | est ~$0.42
+ - ig-delo-on1-c5 <- art/video-src/ig/delo-on1-c5.jpg
+ok ig-delo-on1-c5 5554779 bytes via file
+done 1/1
