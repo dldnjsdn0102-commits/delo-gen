@@ -1,0 +1,15 @@
+capped 7 -> 6
+model gemini-omni-1.2-flash | 6 videos | est ~$2.52
+ - ig-delo-on1-c1 <- art/video-src/ig/delo-on1-c1.jpg
+ - ig-delo-on1-c2 <- art/video-src/ig/delo-on1-c2.jpg
+ - ig-delo-on1-c3 <- art/video-src/ig/delo-on1-c3.jpg
+ - ig-delo-on1-c4 <- art/video-src/ig/delo-on1-c4.jpg
+ - ig-delo-on1-c5 <- art/video-src/ig/delo-on1-c5.jpg
+ - ig-delo-on1-c6 <- art/video-src/ig/delo-on1-c6.jpg
+ok ig-delo-on1-c1 5082345 bytes via file
+ok ig-delo-on1-c2 4264341 bytes via file
+ok ig-delo-on1-c3 6032960 bytes via file
+FAIL ig-delo-on1-c4 429 Your project is temporarily rate-limited to prevent exceeding its monthly spending cap. Please raise your project spend cap or wait before retrying.
+FAIL ig-delo-on1-c5 429 Your project is temporarily rate-limited to prevent exceeding its monthly spending cap. Please raise your project spend cap or wait before retrying.
+FAIL ig-delo-on1-c6 429 Your project is temporarily rate-limited to prevent exceeding its monthly spending cap. Please raise your project spend cap or wait before retrying.
+done 3/6

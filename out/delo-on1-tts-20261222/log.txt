@@ -1,0 +1,7 @@
+ok d1 gemini-2.5-pro-preview-tts
+ok d2 gemini-2.5-pro-preview-tts
+ok d3 gemini-2.5-pro-preview-tts
+fail d4 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok d5 gemini-2.5-pro-preview-tts
+ok d6 gemini-2.5-pro-preview-tts
+ok d7 gemini-2.5-pro-preview-tts
