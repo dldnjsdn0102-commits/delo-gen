@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-sheep-p1 <- art/video-src/ig/bench-sheep-p1.jpg
+ - bench-sheep-p2 <- art/video-src/ig/bench-sheep-p2.jpg
+ok bench-sheep-p1 4802593 bytes via file
+ok bench-sheep-p2 5958232 bytes via file
+done 2/2
