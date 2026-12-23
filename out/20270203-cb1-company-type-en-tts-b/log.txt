@@ -1,0 +1,2 @@
+ok k2 gemini-2.5-pro-preview-tts
+ok k3 gemini-2.5-pro-preview-tts
