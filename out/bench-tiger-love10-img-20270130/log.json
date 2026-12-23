@@ -1,0 +1,17 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 2,
+ "at": "2026-12-23T18:17:11.222Z",
+ "log": [
+  {
+   "id": "bench-tiger-love10-p1",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "bench-tiger-love10-p2",
+   "v": 1,
+   "ok": true
+  }
+ ]
+}
