@@ -1,0 +1,3 @@
+ok w1-promo-p1 1
+ok w1-promo-p2 1
+생성 2 장
