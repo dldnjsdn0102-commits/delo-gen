@@ -1,0 +1,17 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 2,
+ "at": "2026-12-23T06:00:58.666Z",
+ "log": [
+  {
+   "id": "bench-rabbit-p1",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "bench-rabbit-p2",
+   "v": 1,
+   "ok": true
+  }
+ ]
+}
