@@ -1,0 +1,5 @@
+ok cover-pastlife 1
+ok cover-pastlife 2
+ok cover-luckcal 1
+ok cover-luckcal 2
+생성 4 장

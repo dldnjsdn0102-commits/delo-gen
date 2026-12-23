@@ -1,0 +1,13 @@
+ok pl-monk 1
+ok pl-painter 1
+ok pl-merchant 1
+ok pl-envoy 1
+ok pl-musician 1
+ok pl-storyteller 1
+ok pl-scholar 1
+ok pl-general 1
+ok pl-gardener 1
+ok pl-cook 1
+ok pl-smith 1
+ok pl-magistrate 1
+생성 12 장

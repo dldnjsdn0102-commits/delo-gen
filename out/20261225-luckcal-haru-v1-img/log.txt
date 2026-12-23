@@ -1,0 +1,4 @@
+ok lc-hero 1
+ok lc-hero 2
+ok lc-hero 3
+생성 3 장
