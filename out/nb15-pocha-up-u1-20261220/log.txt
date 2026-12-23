@@ -1,0 +1,9 @@
+ok up-warm 1
+ok up-warm 2
+ok up-cushion 1
+ok up-cushion 2
+ok up-tipjar 1
+ok up-tipjar 2
+ok up-sign 1
+ok up-sign 2
+생성 8 장
