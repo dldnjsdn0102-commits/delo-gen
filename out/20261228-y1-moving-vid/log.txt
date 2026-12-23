@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - y1-moving-p1 <- art/video-src/ig/y1-moving-p1.jpg
+ - y1-moving-p2 <- art/video-src/ig/y1-moving-p2.jpg
+ok y1-moving-p1 6327614 bytes via file
+ok y1-moving-p2 5567387 bytes via file
+done 2/2
