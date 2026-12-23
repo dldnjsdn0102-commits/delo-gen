@@ -1,0 +1,3 @@
+ok rta-s12f-p1 1
+ok rta-s12f-p2 1
+생성 2 장
