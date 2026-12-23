@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s5w-p1 <- art/video-src/ig/rta-s5w-p1.jpg
+ - rta-s5w-p2 <- art/video-src/ig/rta-s5w-p2.jpg
+ok rta-s5w-p1 5325091 bytes via file
+ok rta-s5w-p2 5213527 bytes via file
+done 2/2
