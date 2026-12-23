@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - m2-frugal-p1 <- art/video-src/ig/m2-frugal-p1.jpg
+ - m2-frugal-p2 <- art/video-src/ig/m2-frugal-p2.jpg
+ok m2-frugal-p1 7058286 bytes via file
+ok m2-frugal-p2 7917443 bytes via file
+done 2/2
