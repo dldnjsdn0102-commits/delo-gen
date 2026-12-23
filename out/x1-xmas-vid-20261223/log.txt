@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - x1-xmas-p1 <- art/video-src/ig/x1-xmas-p1.jpg
+ - x1-xmas-p2 <- art/video-src/ig/x1-xmas-p2.jpg
+ok x1-xmas-p1 7682871 bytes via file
+ok x1-xmas-p2 8211284 bytes via file
+done 2/2
