@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - delo-hm1-p1 <- art/video-src/ig/delo-hm1-p1.jpg
+ - delo-hm1-p2 <- art/video-src/ig/delo-hm1-p2.jpg
+ok delo-hm1-p1 5286822 bytes via file
+ok delo-hm1-p2 5314947 bytes via file
+done 2/2
