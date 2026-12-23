@@ -1,0 +1,38 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "j1",
+   "ok": false,
+   "err": "no audio {\"candidates\":[{\"finishReason\":\"OTHER\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":60,\"totalTokenCount\":60,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":60}],\"serviceTier\":\"stand"
+  },
+  {
+   "id": "j2",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "j3",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "j4",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "j5",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts"
+}
