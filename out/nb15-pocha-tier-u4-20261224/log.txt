@@ -1,0 +1,9 @@
+ok bg-t3-portrait 1
+ok bg-t3-portrait 2
+ok bg-t3-landscape 1
+ok bg-t3-landscape 2
+ok bg-t5-portrait 1
+ok bg-t5-portrait 2
+ok bg-t5-landscape 1
+ok bg-t5-landscape 2
+생성 8 장
