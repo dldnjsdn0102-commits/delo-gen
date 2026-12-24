@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-rat-p1 <- art/video-src/ig/bench-rat-p1.jpg
+ - bench-rat-p2 <- art/video-src/ig/bench-rat-p2.jpg
+ok bench-rat-p1 5858340 bytes via file
+ok bench-rat-p2 5239017 bytes via file
+done 2/2
