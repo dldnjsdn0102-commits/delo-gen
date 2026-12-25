@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s9p-p1 <- art/video-src/ig/rta-s9p-p1.jpg
+ - rta-s9p-p2 <- art/video-src/ig/rta-s9p-p2.jpg
+ok rta-s9p-p1 6774015 bytes via file
+ok rta-s9p-p2 6147182 bytes via file
+done 2/2
