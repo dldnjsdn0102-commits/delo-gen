@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - w1-promo-p1 <- art/video-src/ig/w1-promo-p1.jpg
+ - w1-promo-p2 <- art/video-src/ig/w1-promo-p2.jpg
+ok w1-promo-p1 6547664 bytes via file
+ok w1-promo-p2 7081817 bytes via file
+done 2/2
