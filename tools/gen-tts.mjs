@@ -37,7 +37,10 @@ async function say(model, text, voice = spec.voice, direction = spec.direction, 
   const p = j.candidates?.[0]?.content?.parts?.find(x => x.inlineData);
   if (!p) throw new Error('no audio ' + JSON.stringify(j).slice(0, 200));
   const rate = +((p.inlineData.mimeType || '').match(/rate=(\d+)/)?.[1] || 24000);
-  return wav(Buffer.from(p.inlineData.data, 'base64'), rate);
+  const buf = Buffer.from(p.inlineData.data, 'base64');
+  // 새 모델(gemini-3.8-flash-tts 등)은 이미 완성된 WAV 를 준다. 머리말을 또 씌우면 뒤의 서명 자료가 줄 끝마다 0.15초 지지직 소리로 난다(12/25) → 받은 그대로 쓴다.
+  if (buf.subarray(0, 4).toString('latin1') === 'RIFF' && buf.subarray(8, 12).toString('latin1') === 'WAVE') return buf;
+  return wav(buf, rate);
 }
 let model = null;
 for (const m of pref) { try { await say(m, 'Test.'); model = m; break; } catch (e) { log.tried.push({ m, err: String(e.message).slice(0, 200) }); } }
