@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s10p-p1 <- art/video-src/ig/rta-s10p-p1.jpg
+ - rta-s10p-p2 <- art/video-src/ig/rta-s10p-p2.jpg
+ok rta-s10p-p1 4929403 bytes via file
+ok rta-s10p-p2 4745832 bytes via file
+done 2/2
