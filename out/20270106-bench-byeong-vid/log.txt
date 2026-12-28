@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-byeong-p1 <- art/video-src/ig/bench-byeong-p1.jpg
+ - bench-byeong-p2 <- art/video-src/ig/bench-byeong-p2.jpg
+ok bench-byeong-p1 6697857 bytes via file
+ok bench-byeong-p2 5521651 bytes via file
+done 2/2
