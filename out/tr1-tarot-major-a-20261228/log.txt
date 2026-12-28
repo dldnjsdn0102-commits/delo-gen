@@ -1,0 +1,15 @@
+ok tr-fool 1
+ok tr-fool 2
+ok tr-magician 1
+ok tr-magician 2
+ok tr-priestess 1
+ok tr-priestess 2
+ok tr-empress 1
+ok tr-empress 2
+ok tr-emperor 1
+ok tr-emperor 2
+ok tr-hierophant 1
+ok tr-hierophant 2
+MAX_IMAGES 도달, 멈춤
+MAX_IMAGES 도달, 멈춤
+생성 12 장
