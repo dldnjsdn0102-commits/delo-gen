@@ -1,0 +1,33 @@
+ok x1201 gemini-2.5-pro-preview-tts
+ok x1202 gemini-2.5-pro-preview-tts
+ok x1203 gemini-2.5-pro-preview-tts
+ok x1204 gemini-2.5-pro-preview-tts
+ok x1205 gemini-2.5-pro-preview-tts
+ok x1206 gemini-2.5-pro-preview-tts
+ok x1207 gemini-2.5-pro-preview-tts
+ok x1208 gemini-2.5-pro-preview-tts
+ok x1209 gemini-2.5-pro-preview-tts
+ok x1210 gemini-2.5-pro-preview-tts
+ok x1301 gemini-2.5-pro-preview-tts
+ok x1302 gemini-2.5-pro-preview-tts
+ok x1303 gemini-2.5-pro-preview-tts
+ok x1304 gemini-2.5-pro-preview-tts
+ok x1305 gemini-2.5-pro-preview-tts
+ok x1306 gemini-2.5-pro-preview-tts
+fail x1307 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok x1308 gemini-2.5-pro-preview-tts
+ok x1309 gemini-2.5-pro-preview-tts
+ok x1401 gemini-2.5-pro-preview-tts
+ok x1402 gemini-2.5-pro-preview-tts
+ok x1403 gemini-2.5-pro-preview-tts
+ok x1404 gemini-2.5-pro-preview-tts
+ok x1405 gemini-2.5-pro-preview-tts
+ok x1406 gemini-2.5-pro-preview-tts
+ok x1407 gemini-2.5-pro-preview-tts
+ok x1408 gemini-2.5-pro-preview-tts
+ok x1409 gemini-2.5-pro-preview-tts
+ok x1410 gemini-2.5-pro-preview-tts
+ok x1411 gemini-2.5-pro-preview-tts
+fail x1412 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok x1413 gemini-2.5-pro-preview-tts
+ok x1414 gemini-2.5-pro-preview-tts
