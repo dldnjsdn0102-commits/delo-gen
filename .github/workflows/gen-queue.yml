@@ -61,7 +61,14 @@ jobs:
             fi
             todo="$todo $id"
           done
-          todo=$(echo $todo | tr ' ' '\n' | head -3 | tr '\n' ' ')
+          # 12/28 사장실: 목소리는 4개까지 나란히 만든다(줄마다 7초 쉬어 분당 한도 안). 나머지는 3개까지
+          t=0; o=0; pick=""; rest=0
+          for id in $todo; do
+            if grep -Eq '"kind" *: *"tts"' "art/gen-queue/$id.json"; then [ $t -lt 4 ] && { t=$((t+1)); pick="$pick $id"; } || rest=1
+            else [ $o -lt 3 ] && { o=$((o+1)); pick="$pick $id"; } || rest=1; fi
+          done
+          todo=$(echo $pick)
+          echo "rest=$rest" >> "$GITHUB_OUTPUT"
           echo "todo=$todo" >> "$GITHUB_OUTPUT"
           echo "vmax=$(( left < 2 ? left : 2 ))" >> "$GITHUB_OUTPUT"
           echo "new: $todo"
@@ -80,7 +87,21 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
           git config user.name "delo-gen-queue"; git config user.email "delo-gen-queue@users.noreply.github.com"
           mkdir -p /tmp/res
+          # 목소리: 나란히
           for id in $TODO; do
+            req="art/gen-queue/$id.json"
+            [ "$(jq -r '.kind // ""' "$req")" = tts ] || continue
+            (
+              r=/tmp/res/$id; mkdir -p "$r"
+              if SPEC=$(jq -r '.spec // ""' "$req") ONLY=$(jq -r '.only // ""' "$req") STYLE_MODE=$(jq -r '.style_mode // "tags"' "$req") \
+                 VOICE=$(jq -r '.voice // ""' "$req") TTS_MODEL=$(jq -r '.model // ""' "$req") OUT_DIR="$r" \
+                 node tools/gen-tts.mjs > "$r/log.txt" 2>&1; then echo ok > "$r/DONE"; else tail -40 "$r/log.txt" > "$r/FAILED"; fi
+              grep -v -i "key\|token" "$r/log.txt" | tail -60 > "$r/log.tmp"; mv "$r/log.tmp" "$r/log.txt"
+            ) &
+            sleep 3
+          done
+          for id in $TODO; do
+            [ "$(jq -r '.kind // ""' "art/gen-queue/$id.json")" = tts ] && continue
             req="art/gen-queue/$id.json"
             kind=$(jq -r '.kind // ""' "$req")
             rm -rf art/out art/vout art/tout art/mout
@@ -92,7 +113,6 @@ jobs:
             case "$kind" in
               images) tool=gen-images; dir=art/out ;;
               videos) tool=gen-videos; dir=art/vout ;;
-              tts)    tool=gen-tts;    dir=art/tout ;;
               music)  tool=gen-music;  dir=art/mout ;;
               *) tool=""; dir="" ;;
             esac
@@ -112,6 +132,7 @@ jobs:
             fi
             grep -v -i "key\|token" "/tmp/res/$id/log.txt" | tail -60 > "/tmp/res/$id/log.tmp"; mv "/tmp/res/$id/log.tmp" "/tmp/res/$id/log.txt"
           done
+          wait
           if git rev-parse -q --verify out >/dev/null; then git worktree add /tmp/ob out; else git worktree add --orphan -b out /tmp/ob; fi
           cd /tmp/ob
           mkdir -p out && cp -r /tmp/res/. out/
@@ -122,6 +143,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sleep 240
+          [ "${{ steps.find.outputs.rest }}" = 1 ] && sleep 10 || sleep 240
           curl -s -o /dev/null -w "self-dispatch %{http_code}\n" -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/${{ github.repository }}/actions/workflows/gen-queue.yml/dispatches" -d '{"ref":"main"}'

@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const KEY = process.env.GEMINI_API_KEY;
 const SPEC = process.env.SPEC || 'art/yt/ep1-tts.json';
-const OUT = path.resolve('art/tout'); fs.mkdirSync(OUT, { recursive: true });
+const OUT = path.resolve(process.env.OUT_DIR || 'art/tout'); fs.mkdirSync(OUT, { recursive: true });
 const spec = JSON.parse(fs.readFileSync(SPEC, 'utf8'));
 if (process.env.VOICE) { spec.voice = process.env.VOICE; for (const l of spec.lines || []) delete l.voice; } // 목소리 바꿔 듣기(입력값 voice)
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
@@ -49,11 +49,13 @@ if (!model) { fs.writeFileSync(path.join(OUT, 'log.json'), JSON.stringify(log, n
 for (const l of spec.lines) {
   if (process.env.ONLY && !process.env.ONLY.split(',').includes(l.id)) continue;
   await new Promise(res => setTimeout(res, 7000));
-  let done = false, lastErr = '';
+  let done = false, lastErr = '', again = 2;
   while (!done) {
     try { fs.writeFileSync(path.join(OUT, l.id + '.wav'), await say(model, l.text, l.voice || spec.voice, l.direction || spec.direction, 2)); log.lines.push({ id: l.id, ok: true, model }); console.log('ok', l.id, model); done = true; }
     catch (e) {
       lastErr = String(e.message).slice(0, 200);
+      // 12/28: 서버 오류·빈 소리는 같은 모델로 두 번까지 다시(모델이 바뀌면 목소리 결이 달라진다)
+      if (/^5\d\d|^no audio/.test(lastErr) && again-- > 0) { await new Promise(res => setTimeout(res, 8000)); continue; }
       const i = pref.indexOf(model), next = pref.slice(i + 1).find(m => m !== model);
       if (/^429/.test(lastErr) && next) { console.log('quota on', model, '-> switch to', next); (log.switched ||= []).push({ at: l.id, from: model, to: next }); model = next; continue; }
       log.lines.push({ id: l.id, ok: false, err: lastErr }); console.log('fail', l.id, lastErr.slice(0, 80)); done = true;
