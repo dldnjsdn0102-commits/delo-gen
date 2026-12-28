@@ -1,0 +1,19 @@
+ok r407 gemini-2.5-pro-preview-tts
+ok r408 gemini-2.5-pro-preview-tts
+ok r409 gemini-2.5-pro-preview-tts
+ok r410 gemini-2.5-pro-preview-tts
+ok r411 gemini-2.5-pro-preview-tts
+ok r412 gemini-2.5-pro-preview-tts
+ok r413 gemini-2.5-pro-preview-tts
+ok r414 gemini-2.5-pro-preview-tts
+ok r501 gemini-2.5-pro-preview-tts
+ok r502 gemini-2.5-pro-preview-tts
+ok r503 gemini-2.5-pro-preview-tts
+ok r504 gemini-2.5-pro-preview-tts
+ok r505 gemini-2.5-pro-preview-tts
+ok r506 gemini-2.5-pro-preview-tts
+fail r507 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok r508 gemini-2.5-pro-preview-tts
+ok r509 gemini-2.5-pro-preview-tts
+ok r510 gemini-2.5-pro-preview-tts
+ok r511 gemini-2.5-pro-preview-tts

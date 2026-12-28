@@ -1,0 +1,19 @@
+ok r1108 gemini-2.5-pro-preview-tts
+ok r1109 gemini-2.5-pro-preview-tts
+ok r1110 gemini-2.5-pro-preview-tts
+ok r1111 gemini-2.5-pro-preview-tts
+ok r1501 gemini-2.5-pro-preview-tts
+ok r1502 gemini-2.5-pro-preview-tts
+ok r1503 gemini-2.5-pro-preview-tts
+ok r1504 gemini-2.5-pro-preview-tts
+ok r1505 gemini-2.5-pro-preview-tts
+ok r1506 gemini-2.5-pro-preview-tts
+ok r1507 gemini-2.5-pro-preview-tts
+ok r1508 gemini-2.5-pro-preview-tts
+ok r1509 gemini-2.5-pro-preview-tts
+ok r1510 gemini-2.5-pro-preview-tts
+ok r1511 gemini-2.5-pro-preview-tts
+ok r1512 gemini-2.5-pro-preview-tts
+fail r1513 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok r1201 gemini-2.5-pro-preview-tts
+ok r1202 gemini-2.5-pro-preview-tts
