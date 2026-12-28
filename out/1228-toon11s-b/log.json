@@ -1,0 +1,113 @@
+{
+ "tried": [
+  {
+   "m": "gemini-2.5-pro-preview-tts",
+   "err": "no audio {\"candidates\":[{\"finishReason\":\"OTHER\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":28,\"totalTokenCount\":28,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":28}],\"serviceTier\":\"stand"
+  }
+ ],
+ "lines": [
+  {
+   "id": "o401",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o402",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o403",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o404",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o405",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o406",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o407",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o408",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o501",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o502",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o503",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o506",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o507",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o508",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o509",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o510",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o511",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o1102",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "o1104",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-flash-preview-tts"
+}
