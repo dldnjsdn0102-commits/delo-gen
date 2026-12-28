@@ -1,0 +1,19 @@
+ok p101 gemini-2.5-pro-preview-tts
+ok p102 gemini-2.5-pro-preview-tts
+ok p103 gemini-2.5-pro-preview-tts
+ok p104 gemini-2.5-pro-preview-tts
+ok p105 gemini-2.5-pro-preview-tts
+ok p106 gemini-2.5-pro-preview-tts
+fail p107 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok p108 gemini-2.5-pro-preview-tts
+ok p109 gemini-2.5-pro-preview-tts
+ok p201 gemini-2.5-pro-preview-tts
+ok p202 gemini-2.5-pro-preview-tts
+ok p203 gemini-2.5-pro-preview-tts
+ok p204 gemini-2.5-pro-preview-tts
+ok p205 gemini-2.5-pro-preview-tts
+ok p206 gemini-2.5-pro-preview-tts
+ok p207 gemini-2.5-pro-preview-tts
+ok p208 gemini-2.5-pro-preview-tts
+ok p209 gemini-2.5-pro-preview-tts
+ok p210 gemini-2.5-pro-preview-tts
