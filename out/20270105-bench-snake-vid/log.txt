@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-snake-p1 <- art/video-src/ig/bench-snake-p1.jpg
+ - bench-snake-p2 <- art/video-src/ig/bench-snake-p2.jpg
+ok bench-snake-p1 6019105 bytes via file
+ok bench-snake-p2 4481831 bytes via file
+done 2/2
