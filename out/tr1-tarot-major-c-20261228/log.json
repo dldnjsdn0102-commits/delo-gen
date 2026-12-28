@@ -1,0 +1,67 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 12,
+ "at": "2026-12-28T07:22:53.473Z",
+ "log": [
+  {
+   "id": "tr-hanged",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-hanged",
+   "v": 2,
+   "ok": true
+  },
+  {
+   "id": "tr-death",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-death",
+   "v": 2,
+   "ok": true
+  },
+  {
+   "id": "tr-temperance",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-temperance",
+   "v": 2,
+   "ok": true
+  },
+  {
+   "id": "tr-devil",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-devil",
+   "v": 2,
+   "ok": true
+  },
+  {
+   "id": "tr-tower",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-tower",
+   "v": 2,
+   "ok": true
+  },
+  {
+   "id": "tr-star",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "tr-star",
+   "v": 2,
+   "ok": true
+  }
+ ]
+}

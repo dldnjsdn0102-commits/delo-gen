@@ -1,0 +1,13 @@
+ok tr-lovers 1
+ok tr-lovers 2
+ok tr-chariot 1
+ok tr-chariot 2
+ok tr-strength 1
+ok tr-strength 2
+ok tr-hermit 1
+ok tr-hermit 2
+ok tr-wheel 1
+ok tr-wheel 2
+ok tr-justice 1
+ok tr-justice 2
+생성 12 장

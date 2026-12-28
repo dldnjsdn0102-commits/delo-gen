@@ -1,0 +1,13 @@
+ok tr-hanged 1
+ok tr-hanged 2
+ok tr-death 1
+ok tr-death 2
+ok tr-temperance 1
+ok tr-temperance 2
+ok tr-devil 1
+ok tr-devil 2
+ok tr-tower 1
+ok tr-tower 2
+ok tr-star 1
+ok tr-star 2
+생성 12 장

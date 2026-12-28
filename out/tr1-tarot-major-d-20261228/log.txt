@@ -1,0 +1,9 @@
+ok tr-moon 1
+ok tr-moon 2
+ok tr-sun 1
+ok tr-sun 2
+ok tr-judgement 1
+ok tr-judgement 2
+ok tr-world 1
+ok tr-world 2
+생성 8 장
