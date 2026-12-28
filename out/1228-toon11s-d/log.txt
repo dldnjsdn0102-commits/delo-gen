@@ -1,0 +1,22 @@
+ok o1207 gemini-2.5-pro-preview-tts
+ok o1208 gemini-2.5-pro-preview-tts
+ok o1209 gemini-2.5-pro-preview-tts
+ok o1210 gemini-2.5-pro-preview-tts
+ok o1211 gemini-2.5-pro-preview-tts
+ok o1212 gemini-2.5-pro-preview-tts
+ok o1213 gemini-2.5-pro-preview-tts
+ok o1214 gemini-2.5-pro-preview-tts
+ok o1501 gemini-2.5-pro-preview-tts
+ok o1502 gemini-2.5-pro-preview-tts
+ok o1503 gemini-2.5-pro-preview-tts
+fail o1504 500 {
+  "error": {
+    "code": 500,
+    "message": "An internal error has occurr
+ok o1505 gemini-2.5-pro-preview-tts
+ok o1506 gemini-2.5-pro-preview-tts
+ok o1507 gemini-2.5-pro-preview-tts
+ok o1508 gemini-2.5-pro-preview-tts
+ok o1511 gemini-2.5-pro-preview-tts
+fail o1513 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok o1301 gemini-2.5-pro-preview-tts
