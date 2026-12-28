@@ -1,0 +1,19 @@
+ok o702 gemini-2.5-pro-preview-tts
+ok o703 gemini-2.5-pro-preview-tts
+ok o704 gemini-2.5-pro-preview-tts
+ok o705 gemini-2.5-pro-preview-tts
+ok o706 gemini-2.5-pro-preview-tts
+ok o707 gemini-2.5-pro-preview-tts
+ok o708 gemini-2.5-pro-preview-tts
+ok o709 gemini-2.5-pro-preview-tts
+ok o711 gemini-2.5-pro-preview-tts
+ok o712 gemini-2.5-pro-preview-tts
+fail o713 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok o714 gemini-2.5-pro-preview-tts
+ok o715 gemini-2.5-pro-preview-tts
+ok o801 gemini-2.5-pro-preview-tts
+ok o802 gemini-2.5-pro-preview-tts
+ok o803 gemini-2.5-pro-preview-tts
+ok o804 gemini-2.5-pro-preview-tts
+ok o805 gemini-2.5-pro-preview-tts
+ok o806 gemini-2.5-pro-preview-tts

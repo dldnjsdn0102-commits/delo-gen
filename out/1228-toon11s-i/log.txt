@@ -1,0 +1,11 @@
+ok o606 gemini-2.5-pro-preview-tts
+ok o609 gemini-2.5-pro-preview-tts
+ok o610 gemini-2.5-pro-preview-tts
+ok o1213 gemini-2.5-pro-preview-tts
+ok o1504 gemini-2.5-pro-preview-tts
+ok o1513 gemini-2.5-pro-preview-tts
+ok o1306 gemini-2.5-pro-preview-tts
+ok o1313 gemini-2.5-pro-preview-tts
+ok o1403 gemini-2.5-pro-preview-tts
+fail o1414 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok o1415 gemini-2.5-pro-preview-tts
