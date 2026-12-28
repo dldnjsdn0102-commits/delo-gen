@@ -1,0 +1,17 @@
+{
+ "model": "gemini-nano-banana-2.1",
+ "made": 2,
+ "at": "2026-12-28T13:57:10.654Z",
+ "log": [
+  {
+   "id": "cover-tarot",
+   "v": 1,
+   "ok": true
+  },
+  {
+   "id": "cover-tarot",
+   "v": 2,
+   "ok": true
+  }
+ ]
+}

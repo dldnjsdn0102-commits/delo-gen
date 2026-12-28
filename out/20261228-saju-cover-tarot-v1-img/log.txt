@@ -1,0 +1,3 @@
+ok cover-tarot 1
+ok cover-tarot 2
+생성 2 장
