@@ -1,0 +1,31 @@
+ok x501 gemini-2.5-pro-preview-tts
+quota on gemini-2.5-pro-preview-tts -> switch to gemini-2.5-flash-preview-tts
+ok x502 gemini-2.5-flash-preview-tts
+ok x503 gemini-2.5-flash-preview-tts
+ok x504 gemini-2.5-flash-preview-tts
+ok x505 gemini-2.5-flash-preview-tts
+ok x506 gemini-2.5-flash-preview-tts
+ok x507 gemini-2.5-flash-preview-tts
+ok x508 gemini-2.5-flash-preview-tts
+ok x509 gemini-2.5-flash-preview-tts
+ok x510 gemini-2.5-flash-preview-tts
+ok x511 gemini-2.5-flash-preview-tts
+ok x512 gemini-2.5-flash-preview-tts
+ok x513 gemini-2.5-flash-preview-tts
+ok x514 gemini-2.5-flash-preview-tts
+ok x601 gemini-2.5-flash-preview-tts
+ok x602 gemini-2.5-flash-preview-tts
+ok x603 gemini-2.5-flash-preview-tts
+ok x604 gemini-2.5-flash-preview-tts
+ok x605 gemini-2.5-flash-preview-tts
+ok x606 gemini-2.5-flash-preview-tts
+fail x607 400 {
+  "error": {
+    "code": 400,
+    "message": "Model tried to generate text
+ok x608 gemini-2.5-flash-preview-tts
+ok x609 gemini-2.5-flash-preview-tts
+ok x610 gemini-2.5-flash-preview-tts
+ok x611 gemini-2.5-flash-preview-tts
+ok x612 gemini-2.5-flash-preview-tts
+ok x613 gemini-2.5-flash-preview-tts
