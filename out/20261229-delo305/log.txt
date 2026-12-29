@@ -1,0 +1,11 @@
+ok x305w1 gemini-2.5-pro-preview-tts
+ok x305h1 gemini-2.5-pro-preview-tts
+ok x305w2 gemini-2.5-pro-preview-tts
+ok x305h2 gemini-2.5-pro-preview-tts
+ok x305w3 gemini-2.5-pro-preview-tts
+ok x305h3 gemini-2.5-pro-preview-tts
+ok x305w4 gemini-2.5-pro-preview-tts
+ok x305h4 gemini-2.5-pro-preview-tts
+ok x305w5 gemini-2.5-pro-preview-tts
+ok x305h5 gemini-2.5-pro-preview-tts
+ok x305w6 gemini-2.5-pro-preview-tts
