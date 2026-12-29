@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s18g-p1 <- art/video-src/ig/rta-s18g-p1.jpg
+ - rta-s18g-p2 <- art/video-src/ig/rta-s18g-p2.jpg
+ok rta-s18g-p1 5629920 bytes via file
+ok rta-s18g-p2 5998293 bytes via file
+done 2/2
