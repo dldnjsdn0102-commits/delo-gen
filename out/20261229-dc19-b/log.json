@@ -1,0 +1,210 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "s501",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s502",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s503",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s504",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s505",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s506",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s507",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s508",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s509",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s510",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s511",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s512",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s601",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s602",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s603",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s604",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s605",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s606",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s607",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s608",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s609",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s610",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s611",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s612",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s613",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1101",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1102",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1103",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1104",
+   "ok": false,
+   "err": "no audio {\"candidates\":[{\"finishReason\":\"OTHER\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":41,\"totalTokenCount\":41,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":41}],\"serviceTier\":\"stand"
+  },
+  {
+   "id": "s1105",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1106",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1107",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1108",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1109",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1110",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1111",
+   "ok": false,
+   "err": "no audio {\"candidates\":[{\"finishReason\":\"OTHER\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":42,\"totalTokenCount\":42,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":42}],\"serviceTier\":\"stand"
+  },
+  {
+   "id": "s1112",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1113",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts",
+ "switched": [
+  {
+   "at": "s502",
+   "from": "gemini-2.5-pro-preview-tts",
+   "to": "gemini-2.5-flash-preview-tts"
+  }
+ ]
+}
