@@ -1,0 +1,31 @@
+quota on gemini-2.5-pro-preview-tts -> switch to gemini-2.5-flash-preview-tts
+ok x101 gemini-2.5-flash-preview-tts
+ok x102 gemini-2.5-flash-preview-tts
+ok x103 gemini-2.5-flash-preview-tts
+ok x104 gemini-2.5-flash-preview-tts
+ok x105 gemini-2.5-flash-preview-tts
+ok x106 gemini-2.5-flash-preview-tts
+ok x107 gemini-2.5-flash-preview-tts
+ok x108 gemini-2.5-flash-preview-tts
+ok x109 gemini-2.5-flash-preview-tts
+ok x110 gemini-2.5-flash-preview-tts
+ok x111 gemini-2.5-flash-preview-tts
+ok x112 gemini-2.5-flash-preview-tts
+ok x113 gemini-2.5-flash-preview-tts
+fail x201 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok x202 gemini-2.5-flash-preview-tts
+ok x203 gemini-2.5-flash-preview-tts
+ok x204 gemini-2.5-flash-preview-tts
+ok x205 gemini-2.5-flash-preview-tts
+ok x206 gemini-2.5-flash-preview-tts
+ok x207 gemini-2.5-flash-preview-tts
+ok x208 gemini-2.5-flash-preview-tts
+ok x209 gemini-2.5-flash-preview-tts
+ok x210 gemini-2.5-flash-preview-tts
+ok x211 gemini-2.5-flash-preview-tts
+ok x212 gemini-2.5-flash-preview-tts
+ok x213 gemini-2.5-flash-preview-tts
+ok x214 gemini-2.5-flash-preview-tts
+ok x215 gemini-2.5-flash-preview-tts
+ok x216 gemini-2.5-flash-preview-tts
+ok x217 gemini-2.5-flash-preview-tts
