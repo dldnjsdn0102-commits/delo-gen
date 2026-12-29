@@ -1,0 +1,40 @@
+{
+ "tried": [
+  {
+   "m": "gemini-2.5-pro-preview-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co"
+  },
+  {
+   "m": "gemini-2.5-flash-preview-tts",
+   "err": "no audio {\"candidates\":[{\"finishReason\":\"OTHER\",\"index\":0}],\"usageMetadata\":{\"promptTokenCount\":44,\"totalTokenCount\":44,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":44}],\"serviceTier\":\"stand"
+  },
+  {
+   "m": "gemini-2.5-pro-preview-tts",
+   "err": "429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.co"
+  },
+  {
+   "m": "gemini-3.1-flash-tts-preview",
+   "err": "no audio {\"promptFeedback\":{\"blockReason\":\"PROHIBITED_CONTENT\"},\"usageMetadata\":{\"promptTokenCount\":44,\"totalTokenCount\":44,\"promptTokensDetails\":[{\"modality\":\"TEXT\",\"tokenCount\":44}],\"serviceTier\":\"s"
+  }
+ ],
+ "lines": [
+  {
+   "id": "x201b",
+   "ok": true,
+   "model": "gemini-3.8-flash-tts"
+  },
+  {
+   "id": "x201c",
+   "ok": true,
+   "model": "gemini-3.8-flash-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-3.8-flash-tts"
+}
