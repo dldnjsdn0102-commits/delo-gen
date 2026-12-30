@@ -1,0 +1,27 @@
+ok s1301 gemini-2.5-pro-preview-tts
+ok s1302 gemini-2.5-pro-preview-tts
+ok s1303 gemini-2.5-pro-preview-tts
+quota on gemini-2.5-pro-preview-tts -> switch to gemini-2.5-flash-preview-tts
+ok s1304 gemini-2.5-flash-preview-tts
+ok s1305 gemini-2.5-flash-preview-tts
+ok s1306 gemini-2.5-flash-preview-tts
+ok s1307 gemini-2.5-flash-preview-tts
+ok s1308 gemini-2.5-flash-preview-tts
+ok s1309 gemini-2.5-flash-preview-tts
+ok s1310 gemini-2.5-flash-preview-tts
+ok s1311 gemini-2.5-flash-preview-tts
+ok s1312 gemini-2.5-flash-preview-tts
+ok s1313 gemini-2.5-flash-preview-tts
+ok s1314 gemini-2.5-flash-preview-tts
+ok s1315 gemini-2.5-flash-preview-tts
+ok s1316 gemini-2.5-flash-preview-tts
+ok s801 gemini-2.5-flash-preview-tts
+ok s802 gemini-2.5-flash-preview-tts
+ok s803 gemini-2.5-flash-preview-tts
+ok s804 gemini-2.5-flash-preview-tts
+ok s805 gemini-2.5-flash-preview-tts
+ok s806 gemini-2.5-flash-preview-tts
+ok s807 gemini-2.5-flash-preview-tts
+ok s808 gemini-2.5-flash-preview-tts
+ok s809 gemini-2.5-flash-preview-tts
+ok s810 gemini-2.5-flash-preview-tts
