@@ -1,0 +1,185 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "x901",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x902",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x903",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x904",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x905",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x906",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x907",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x908",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x909",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x910",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x911",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x912",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x913",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x914",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x915",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x916",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x917",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x918",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x919",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x920",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x921",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x922",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x923",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x924",
+   "ok": false,
+   "err": "400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Model tried to generate text, but it should only be used for TTS. Make sure your instructions are clear to only generate audio from a given text tra"
+  },
+  {
+   "id": "x925",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x926",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x927",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x928",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x929",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x930",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x931",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x932",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "x933",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts",
+ "switched": [
+  {
+   "at": "x905",
+   "from": "gemini-2.5-pro-preview-tts",
+   "to": "gemini-2.5-flash-preview-tts"
+  }
+ ]
+}
