@@ -1,0 +1,5 @@
+quota on gemini-2.5-pro-preview-tts -> switch to gemini-2.5-flash-preview-tts
+ok s106 gemini-2.5-flash-preview-tts
+ok s1004 gemini-2.5-flash-preview-tts
+ok s1204 gemini-2.5-flash-preview-tts
+ok s704 gemini-2.5-flash-preview-tts

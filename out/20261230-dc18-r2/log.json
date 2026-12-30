@@ -1,0 +1,40 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "s106",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1004",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s1204",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "id": "s704",
+   "ok": true,
+   "model": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts",
+ "switched": [
+  {
+   "at": "s106",
+   "from": "gemini-2.5-pro-preview-tts",
+   "to": "gemini-2.5-flash-preview-tts"
+  }
+ ]
+}
