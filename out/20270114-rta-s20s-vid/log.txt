@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s20s-p1 <- art/video-src/ig/rta-s20s-p1.jpg
+ - rta-s20s-p2 <- art/video-src/ig/rta-s20s-p2.jpg
+ok rta-s20s-p1 5438757 bytes via file
+ok rta-s20s-p2 6360764 bytes via file
+done 2/2
