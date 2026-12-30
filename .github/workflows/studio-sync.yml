@@ -1,0 +1,45 @@
+# 델로앱 '영상' 화면 자료 넣기. 비공개 저장소를 읽어 로그인해야 열리는 창고로 보낸다.
+# ★ 이 실행 기록은 공개다: 제목·대본·주소를 출력하지 않고 산출물(artifact)도 남기지 않는다.
+name: studio sync
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+concurrency: { group: studio-sync, cancel-in-progress: false }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          ref: toon
+          path: _src
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipe/
+            /delo/ep*/*.txt
+            /ep*/*.txt
+            /ep*/*.md
+            /ep*/lines.py
+      - uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          path: _main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /panjeong/game-open.json
+      - run: cp _main/panjeong/game-open.json _src/pipe/game-open.json; which ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - env: { GH_TOKEN: "${{ secrets.PIPE_READ_TOKEN }}" }
+        run: python3 tools/studio-sync.py 2>&1 | sed -E 's/(HTTP Error [0-9]+).*/\1/' | tail -20
+        shell: bash -eo pipefail {0}
