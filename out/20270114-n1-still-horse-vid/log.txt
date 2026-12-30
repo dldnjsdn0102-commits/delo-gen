@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - n1-still-horse-p1 <- art/video-src/ig/n1-still-horse-p1.jpg
+ - n1-still-horse-p2 <- art/video-src/ig/n1-still-horse-p2.jpg
+ok n1-still-horse-p1 8451355 bytes via file
+ok n1-still-horse-p2 5661016 bytes via file
+done 2/2
