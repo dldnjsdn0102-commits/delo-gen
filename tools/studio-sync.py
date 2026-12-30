@@ -220,7 +220,7 @@ def main():
     if DRY:print('DRY',len(det),'편',len(jobs),'파일');return
     for k,sha,kind,_ in todo:
         if time.time()-T0>LIMIT:break
-        try:api('PUT','/in/'+k,make(sha,kind,k.split('.')[-1]),'image/webp' if k.endswith('webp') else 'video/mp4');have.add(k);ok+=1
+        try:api('PUT','/in/'+k,make(sha,kind,k.split('.')[-1]),'image/webp' if k.endswith('webp') else 'video/mp4');have.add(k);ok+=1;(ok%30==0) and put_index()
         except Exception:bad+=1
     put_index();live={j[0] for j in jobs};gone=[k for k in have if k.startswith('m/') and k not in live]
     if gone and len(gone)<60 and len(live)>200:api('POST','/in/delete',json.dumps(gone).encode(),'application/json')
