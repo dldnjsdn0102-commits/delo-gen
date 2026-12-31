@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s22v-p1 <- art/video-src/ig/rta-s22v-p1.jpg
+ - rta-s22v-p2 <- art/video-src/ig/rta-s22v-p2.jpg
+ok rta-s22v-p1 6911995 bytes via file
+ok rta-s22v-p2 8506314 bytes via file
+done 2/2
