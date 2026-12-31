@@ -1,0 +1,10 @@
+ok dc-h-stir 1
+ok dc-h-stir-open 1
+ok dc-h-stir-blink 1
+ok dc-w-ask 1
+ok dc-w-ask-open 1
+ok dc-w-ask-blink 1
+ok dc-w-eat 1
+ok dc-w-eat-open 1
+ok dc-h-shock 1
+생성 9 장
