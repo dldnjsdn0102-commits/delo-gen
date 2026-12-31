@@ -1,0 +1,33 @@
+name: blend-frames
+on:
+  workflow_dispatch:
+    inputs:
+      scene: {description: scene, required: true, default: scene1}
+      frames: {description: total frames, required: true, default: '121'}
+      size: {description: W H samples, required: true, default: '1280 720 16'}
+permissions: {contents: read}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix: {k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: render
+        env:
+          SCENE: ${{ inputs.scene }}
+          N: ${{ inputs.frames }}
+          SIZE: ${{ inputs.size }}
+          K: ${{ matrix.k }}
+        run: |
+          [[ "$SCENE" =~ ^[a-z0-9]+$ && "$N" =~ ^[0-9]+$ && "$SIZE" =~ ^[0-9]+\ [0-9]+\ [0-9]+$ ]] || exit 1
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libegl1 >/dev/null
+          pip install -q bpy==5.3.1 numpy
+          mkdir -p out; python -W ignore blend/$SCENE.py $SIZE "list(range($K,$N,16))" out > log.txt 2>&1 || (tail -20 log.txt; exit 1)
+          ls out | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: 'fr-${{ matrix.k }}', path: out, retention-days: 3, compression-level: 0}
