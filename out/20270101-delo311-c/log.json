@@ -1,0 +1,118 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "x701",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x702",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x703",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x704",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x705",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x706",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x707",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x708",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x709",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x710",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x711",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x801",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x802",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x803",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x804",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x901",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x902",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x903",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x904",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x905",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "x906",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts"
+}
