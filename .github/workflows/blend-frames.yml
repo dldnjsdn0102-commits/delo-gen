@@ -1,33 +1,70 @@
+# 12/31 사장: 3D 장면을 16대에 나눠 그리고 만화 처리한 뒤 한 영상으로 묶는다. 장면 파일은 비공개 저장소 art/blend/ 에서 읽기만 한다.
+# 장면 파일 부르는 법: python scene.py <폭> <높이> <샘플> "<프레임 목록>" <폴더>  →  <폴더>/0000.exr …
+# 만화 처리 파일: python post.py "<프레임 목록>"  (x/0000.exr → p/0000.png)
 name: blend-frames
 on:
   workflow_dispatch:
     inputs:
-      scene: {description: scene, required: true, default: scene1}
-      frames: {description: total frames, required: true, default: '121'}
-      size: {description: W H samples, required: true, default: '1280 720 16'}
+      id: {required: true}
+      scene: {required: true}
+      post: {required: true, default: art/blend/post.py}
+      frames: {required: true, default: '121'}
+      size: {required: true, default: '1280 720 16'}
 permissions: {contents: read}
 jobs:
   r:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix: {k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
     steps:
       - uses: actions/checkout@v4
+        with:
+          repository: dldnjsdn0102-commits/nb08-pipeline
+          token: ${{ secrets.PIPE_READ_TOKEN }}
+          sparse-checkout: art/blend
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with: {python-version: '3.13'}
       - name: render
         env:
           SCENE: ${{ inputs.scene }}
+          POST: ${{ inputs.post }}
           N: ${{ inputs.frames }}
           SIZE: ${{ inputs.size }}
           K: ${{ matrix.k }}
         run: |
-          [[ "$SCENE" =~ ^[a-z0-9]+$ && "$N" =~ ^[0-9]+$ && "$SIZE" =~ ^[0-9]+\ [0-9]+\ [0-9]+$ ]] || exit 1
+          re='^art/blend/[A-Za-z0-9_-]+\.py$'
+          [[ "$SCENE" =~ $re && "$POST" =~ $re && "$N" =~ ^[0-9]{1,3}$ && "$SIZE" =~ ^[0-9]{3,4}\ [0-9]{3,4}\ [0-9]{1,3}$ ]] || { echo bad input; exit 1; }
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-cjk-extra libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 libegl1 >/dev/null
-          pip install -q bpy==5.3.1 numpy
-          mkdir -p out; python -W ignore blend/$SCENE.py $SIZE "list(range($K,$N,16))" out > log.txt 2>&1 || (tail -20 log.txt; exit 1)
-          ls out | wc -l
+          pip install -q bpy==5.3.1 numpy OpenEXR opencv-python-headless
+          mkdir -p x p; L="list(range($K,$N,16))"
+          { python -W ignore "$SCENE" $SIZE "$L" x && python -W ignore "$POST" "$L"; } > log.txt 2>&1 || { grep -E "Error|line " log.txt | tail -6; exit 1; }
+          ls p | wc -l
       - uses: actions/upload-artifact@v4
-        with: {name: 'fr-${{ matrix.k }}', path: out, retention-days: 3, compression-level: 0}
+        with: {name: 'fr-${{ matrix.k }}', path: p, retention-days: 1, compression-level: 0}
+  merge:
+    needs: r
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: out, fetch-depth: 1}
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'fr-*', path: /tmp/p, merge-multiple: true}
+        continue-on-error: true
+      - env:
+          ID: ${{ inputs.id }}
+          N: ${{ inputs.frames }}
+        run: |
+          [[ "$ID" =~ ^[A-Za-z0-9._-]{1,80}$ ]] || exit 1
+          sudo apt-get install -y -qq ffmpeg >/dev/null; d="out/$ID"; mkdir -p "$d"; have=$(ls /tmp/p 2>/dev/null | wc -l)
+          if [ "$have" = "$N" ]; then
+            ffmpeg -v error -y -framerate 12 -i /tmp/p/%04d.png -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p "$d/clip.mp4" && echo ok > "$d/DONE"
+          else echo "$have / $N 장만 나옴. 장면 파일을 작게(480 270 4) 먼저 돌려 오류를 고친 뒤 새 id로" > "$d/FAILED"; fi
+          git config user.name delo-gen-queue; git config user.email delo-gen-queue@users.noreply.github.com
+          git add "$d" && git commit -qm "blend: $ID"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:out && exit 0; git pull -q --rebase origin out; sleep 3; done; exit 1
