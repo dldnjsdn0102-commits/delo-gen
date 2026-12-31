@@ -1,0 +1,5 @@
+ok delo-style-a 1
+ok delo-style-b 1
+ok delo-style-c 1
+ok delo-style-d 1
+생성 4 장
