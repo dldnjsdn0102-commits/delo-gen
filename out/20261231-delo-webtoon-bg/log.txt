@@ -1,0 +1,5 @@
+ok dw-bg-h 1
+ok dw-bg-w 1
+ok dw-pan 1
+ok dw-pan2 1
+생성 4 장
