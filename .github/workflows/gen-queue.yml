@@ -145,7 +145,10 @@ jobs:
           if git rev-parse -q --verify out >/dev/null; then git worktree add /tmp/ob out; else git worktree add --orphan -b out /tmp/ob; fi
           cd /tmp/ob
           mkdir -p out && cp -r /tmp/res/. out/
-          git add out && git commit -qm "queue: $TODO" && git push -q origin out
+          git add out && git commit -qm "queue: $TODO"
+          # 12/31 사장: 3D 작업이 먼저 올리면 거절돼 결과가 버려졌다. 다시 받아 얹고 5번까지 올린다.
+          ok=; for n in 1 2 3 4 5; do git push -q origin out && ok=1 && break; sleep $((n*4)); git pull -q --rebase origin out || { git rebase --abort || true; }; done
+          [ -n "$ok" ]
           ls -R out | head -50
       - name: Keep the queue alive (12/20 사장실 — GitHub 10분 예약이 몇 시간씩 밀려서, 끝나면 4분 뒤 스스로 다시 실행. 멈추려면 이 워크플로를 Disable)
         if: always()
