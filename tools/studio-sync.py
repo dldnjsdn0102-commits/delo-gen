@@ -237,7 +237,7 @@ def main():
     for k,sha,kind,_ in todo:
         if time.time()-T0>LIMIT:break
         try:api('PUT','/in/'+k,make(sha,kind,k.split('.')[-1]),'image/webp' if k.endswith('webp') else 'video/mp4');have.add(k);ok+=1;(ok%30==0) and put_index()
-        except Exception:bad+=1
+        except Exception as e:bad+=1;print('못 넣음',k,type(e).__name__,str(e)[:30] if isinstance(e,RuntimeError) else '')
     put_index();live={j[0] for j in jobs};gone=[k for k in have if k.startswith('m/') and k not in live]
     if gone and len(gone)<60 and len(live)>200:api('POST','/in/delete',json.dumps(gone).encode(),'application/json')
     print('편',len(det),'바뀐 글',n,'새 파일',ok,'실패',bad,'남음',len(todo)-ok-bad,'지움',len(gone))
