@@ -1,0 +1,10 @@
+ok x309w1 gemini-2.5-pro-preview-tts
+ok x309h1 gemini-2.5-pro-preview-tts
+ok x309w2 gemini-2.5-pro-preview-tts
+ok x309h2 gemini-2.5-pro-preview-tts
+ok x309h3 gemini-2.5-pro-preview-tts
+ok x309w3 gemini-2.5-pro-preview-tts
+ok x309h4 gemini-2.5-pro-preview-tts
+ok x309w4 gemini-2.5-pro-preview-tts
+ok x309h5 gemini-2.5-pro-preview-tts
+ok x309w5 gemini-2.5-pro-preview-tts
