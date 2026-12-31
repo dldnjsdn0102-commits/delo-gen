@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s21e-p1 <- art/video-src/ig/rta-s21e-p1.jpg
+ - rta-s21e-p2 <- art/video-src/ig/rta-s21e-p2.jpg
+ok rta-s21e-p1 5341651 bytes via file
+ok rta-s21e-p2 5930054 bytes via file
+done 2/2
