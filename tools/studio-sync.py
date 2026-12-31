@@ -199,7 +199,7 @@ def build():
     idx['clips']=cl[::-1];idx['old']={c:[dict(yt=r[0],d=r[1],vis=r[2],t=r[3],v=(med(c,'old',r[4].split('-')[-1]+'v',r[4].split(':')[0],r[4].split(':')[1]+'.mp4','v540') if len(r)>4 and r[4] else ''),c=(med(c,'old',r[4].split('-')[-1]+'c',r[4].split(':')[0],r[4].split(':')[1]+'.jpg','i480') if len(r)>4 and r[4] else '')) for r in L] for c,L in Y.get('old',{}).items()}
     return idx,det
 def make(sha,kind,ext):
-    s=f'tmp/{sha[:12]}';o=s+'.'+ext;w=int(kind[1:])
+    s=f'tmp/{sha[:12]}'+('.jpg' if ext=='webp' else '');o=s+'.'+ext;w=int(kind[1:])
     with open(s,'wb') as f,gh(f'repos/{R}/git/blobs/{sha}',True) as r:
         while True:
             b=r.read(1<<20)
