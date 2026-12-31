@@ -159,10 +159,26 @@ def build():
         g=''
         if c=='nc' and (str(e) in game or f'toon-nc-game{e}' in BR):g=game.get(str(e),'')[:16].replace('T',' ') or '만들어 둠, 여는 날 아직'
         T_=o.get('title') or (u['title'] if u['title'] else q['title']);T_=re.sub(r'\s*\|\s*대충민국 \d+화$','',T_);kind='쇼츠' if tall or '[쇼츠]' in q['title'] else '본편';T_=re.sub(r'^\[(쇼츠|롱폼)\]\s*','',T_)
-        it=dict(e=e,t=T_,k=kind,s=st,l=ST.get(st,st),p=STEP.get(st,1),at=q['at'],w=at,yt=y,c=cov[0][1] if cov else '',v=bool(v),sh=[[x['yt'],x['at']] for x in sh],nc=len(sc),ni=sum(1 for s in sc if s['img']))
+        it=dict(e=e,t=T_,k=kind,s=st,l=ST.get(st,st),p=STEP.get(st,1),at=q['at'],w=at,yt=y,c=cov[0][1] if cov else '',v=bool(v),sh=[[x['yt'],x['at'],x['title']] for x in sh],g=g,nc=len(sc),ni=sum(1 for s in sc if s['img']))
         idx['ch'][c].append(it)
         det[f'{c}/{e}']=dict(ch=c,**it,plot=q.get('plot',''),src=src,memo=memo,sc=sc,still=still,covers=[x[1] for x in cov],video=v,shorts=sh,desc=u['desc'],up=u['text'],log=q.get('log',[])[-14:][::-1],game=g,tall=tall)
     for c in idx['ch']:idx['ch'][c].sort(key=lambda x:-x['e'])
+    # 방들이 방금 한 일: 상태 기록(편·상태마다 가장 새것 하나)과 작가방·게임방이 저장한 기록
+    lim=(NOW-D.timedelta(hours=48)).strftime('%Y-%m-%d %H:%M');fd={}
+    for c,q in eps:
+        for l in q.get('log',[]):
+            m=re.match(r'(\d{4}-\d\d-\d\d \d\d:\d\d) (\S+)',l)
+            if m and m[1]>=lim and m[2] in ST:fd[(c,q['ep'],m[2])]=m[1]
+    feed=[[t,c,str(e),s,''] for (c,e,s),t in fd.items()];cnt={}
+    try:cm=json.load(gh(f'repos/{R}/commits?sha=toon&per_page=100'))
+    except Exception:cm=[]
+    for x in cm:
+        msg=x['commit']['message'].split('\n')[0];t=D.datetime.fromisoformat(x['commit']['author']['date'].replace('Z','+00:00')).astimezone(KST).strftime('%Y-%m-%d %H:%M')
+        m=re.match(r'(series1|series-school|series-wuxia)\s*:\s*(.+)',msg) or re.match(r'(game) (\d+)\s*:\s*(.+)',msg)
+        if not m or t<lim or re.match(r'기록( |$)',m[2]):continue
+        k=m[1] if m[1]!='game' else 'game'+m[2];cnt[k]=cnt.get(k,0)+1
+        if cnt[k]<=2:feed.append([t,m[1],'' if m[1]!='game' else m[2],'','' if m[1]=='game' and m[3] in ST else m[2 if m[1]!='game' else 3][:80]] if m[1]!='game' or m[3] not in ST else [t,'game',m[2],m[3],''])
+    idx['feed']=sorted(feed,reverse=True)[:60]
     # 웹툰 작가방
     ser=[]
     for key,nm in(('series1','직장'),('series-school','학원물'),('series-wuxia','무협')):
