@@ -1,0 +1,25 @@
+ok x312 gemini-2.5-flash-preview-tts
+fail x406 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok x101 gemini-2.5-flash-preview-tts
+ok x104 gemini-2.5-flash-preview-tts
+ok x108 gemini-2.5-flash-preview-tts
+ok x203 gemini-2.5-flash-preview-tts
+ok x206 gemini-2.5-flash-preview-tts
+ok x403 gemini-2.5-flash-preview-tts
+ok x405 gemini-2.5-flash-preview-tts
+ok x407 gemini-2.5-flash-preview-tts
+ok x505 gemini-2.5-flash-preview-tts
+ok x507 gemini-2.5-flash-preview-tts
+ok x508 gemini-2.5-flash-preview-tts
+ok x602 gemini-2.5-flash-preview-tts
+ok x608 gemini-2.5-flash-preview-tts
+ok x610 gemini-2.5-flash-preview-tts
+ok x615 gemini-2.5-flash-preview-tts
+ok x701 gemini-2.5-flash-preview-tts
+ok x702 gemini-2.5-flash-preview-tts
+ok x705 gemini-2.5-flash-preview-tts
+ok x707 gemini-2.5-flash-preview-tts
+ok x902 gemini-2.5-flash-preview-tts
+ok x911 gemini-2.5-flash-preview-tts
+ok x924 gemini-2.5-flash-preview-tts
+ok x1002 gemini-2.5-flash-preview-tts
