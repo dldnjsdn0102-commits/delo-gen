@@ -1,0 +1,5 @@
+ok delo-cp-h 1
+ok delo-cp-h 2
+ok delo-cp-w 1
+ok delo-cp-w 2
+생성 4 장
