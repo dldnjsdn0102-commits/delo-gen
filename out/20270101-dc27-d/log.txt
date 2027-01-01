@@ -1,0 +1,33 @@
+ok s1101 gemini-2.5-pro-preview-tts
+ok s1102 gemini-2.5-pro-preview-tts
+ok s1103 gemini-2.5-pro-preview-tts
+ok s1104 gemini-2.5-pro-preview-tts
+ok s1105 gemini-2.5-pro-preview-tts
+ok s1106 gemini-2.5-pro-preview-tts
+ok s1107 gemini-2.5-pro-preview-tts
+ok s1108 gemini-2.5-pro-preview-tts
+ok s1109 gemini-2.5-pro-preview-tts
+ok s1110 gemini-2.5-pro-preview-tts
+ok s1111 gemini-2.5-pro-preview-tts
+ok s1201 gemini-2.5-pro-preview-tts
+ok s1202 gemini-2.5-pro-preview-tts
+ok s1203 gemini-2.5-pro-preview-tts
+ok s1204 gemini-2.5-pro-preview-tts
+ok s1205 gemini-2.5-pro-preview-tts
+ok s1206 gemini-2.5-pro-preview-tts
+ok s1207 gemini-2.5-pro-preview-tts
+ok s1208 gemini-2.5-pro-preview-tts
+ok s1209 gemini-2.5-pro-preview-tts
+quota on gemini-2.5-pro-preview-tts -> switch to gemini-2.5-flash-preview-tts
+ok s1210 gemini-2.5-flash-preview-tts
+fail s1211 no audio {"candidates":[{"finishReason":"OTHER","index":0}],"usageMetadata":{"pr
+ok s1212 gemini-2.5-flash-preview-tts
+ok s1301 gemini-2.5-flash-preview-tts
+ok s1302 gemini-2.5-flash-preview-tts
+ok s1303 gemini-2.5-flash-preview-tts
+ok s1304 gemini-2.5-flash-preview-tts
+ok s1305 gemini-2.5-flash-preview-tts
+ok s1306 gemini-2.5-flash-preview-tts
+ok s1307 gemini-2.5-flash-preview-tts
+ok s1308 gemini-2.5-flash-preview-tts
+ok s1309 gemini-2.5-flash-preview-tts
