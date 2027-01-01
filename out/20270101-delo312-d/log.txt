@@ -1,0 +1,14 @@
+ok x307a gemini-2.5-pro-preview-tts
+ok x307b gemini-2.5-pro-preview-tts
+ok x403a gemini-2.5-pro-preview-tts
+ok x403b gemini-2.5-pro-preview-tts
+ok x404a gemini-2.5-pro-preview-tts
+ok x404b gemini-2.5-pro-preview-tts
+ok x601a gemini-2.5-pro-preview-tts
+ok x601b gemini-2.5-pro-preview-tts
+ok x702a gemini-2.5-pro-preview-tts
+ok x702b gemini-2.5-pro-preview-tts
+ok x804a gemini-2.5-pro-preview-tts
+ok x804b gemini-2.5-pro-preview-tts
+ok x902a gemini-2.5-pro-preview-tts
+ok x902b gemini-2.5-pro-preview-tts
