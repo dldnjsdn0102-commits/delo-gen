@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - tj1-tojeong-144-p1 <- art/video-src/ig/tj1-tojeong-144-p1.jpg
+ - tj1-tojeong-144-p2 <- art/video-src/ig/tj1-tojeong-144-p2.jpg
+ok tj1-tojeong-144-p1 7508428 bytes via file
+FAIL tj1-tojeong-144-p2 400 Input blocked: Sorry, we can't create videos with real people's names or likenesses. Please remove the reference and try again. If you think this was an error, [send feedback](https://aistudio.google.com/docs/troubleshooting).
+done 1/2
