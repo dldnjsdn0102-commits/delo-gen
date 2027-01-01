@@ -1,0 +1,51 @@
+{
+ "music": [
+  {
+   "n": "models/lyria-3-clip-preview",
+   "methods": [
+    "generateContent",
+    "countTokens"
+   ]
+  },
+  {
+   "n": "models/lyria-3-pro-preview",
+   "methods": [
+    "generateContent",
+    "countTokens"
+   ]
+  },
+  {
+   "n": "models/lyria-3.5",
+   "methods": [
+    "generateContent",
+    "countTokens"
+   ]
+  },
+  {
+   "n": "models/lyria-4",
+   "methods": [
+    "generateContent",
+    "countTokens"
+   ]
+  }
+ ],
+ "audioish": [
+  "models/gemini-2.5-flash-native-audio-latest",
+  "models/gemini-2.5-flash-native-audio-preview-09-2025",
+  "models/gemini-2.5-flash-native-audio-preview-12-2025"
+ ],
+ "tries": [
+  {
+   "m": "lyria-3.5",
+   "mode": "interactions",
+   "st": 400,
+   "e": "{\"error\":{\"message\":\"Request blocked due to copyright/recitation content. Please modify your input and retry.\",\"code\":\"recitation\"}}"
+  },
+  {
+   "m": "lyria-3.5",
+   "mode": "generate",
+   "ok": 1,
+   "mime": "audio/mpeg"
+  }
+ ]
+}
