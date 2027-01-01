@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - cp1-clash-couple-p1 <- art/video-src/ig/cp1-clash-couple-p1.jpg
+ - cp1-clash-couple-p2 <- art/video-src/ig/cp1-clash-couple-p2.jpg
+ok cp1-clash-couple-p1 6494827 bytes via file
+ok cp1-clash-couple-p2 6465872 bytes via file
+done 2/2
