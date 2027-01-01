@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - rta-s25b-p1 <- art/video-src/ig/rta-s25b-p1.jpg
+ - rta-s25b-p2 <- art/video-src/ig/rta-s25b-p2.jpg
+ok rta-s25b-p1 5703749 bytes via file
+ok rta-s25b-p2 5248514 bytes via file
+done 2/2
