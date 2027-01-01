@@ -1,0 +1,173 @@
+{
+ "tried": [],
+ "lines": [
+  {
+   "id": "s121",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s122",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s403",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s102b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s105b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s306b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s406b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s408b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s416b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s512b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s602b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s702b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s802b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s807b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1001b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1002b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1008b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1104b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1211b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1311b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1312b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1313b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1314b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1315b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1316b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1403b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s1503b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s902b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s903b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s905b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s912b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  },
+  {
+   "id": "s914b",
+   "ok": true,
+   "model": "gemini-2.5-pro-preview-tts"
+  }
+ ],
+ "ttsModels": [
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "model": "gemini-2.5-pro-preview-tts"
+}
