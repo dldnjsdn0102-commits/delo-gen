@@ -1,0 +1,5 @@
+capped 2 -> 1
+model gemini-omni-1.2-flash | 1 videos | est ~$0.42
+ - lb1-late-bloom-p1 <- art/video-src/ig/lb1-late-bloom-p1.jpg
+ok lb1-late-bloom-p1 6757832 bytes via file
+done 1/1
