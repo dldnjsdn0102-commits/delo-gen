@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-ox-love10-p1 <- art/video-src/ig/bench-ox-love10-p1.jpg
+ - bench-ox-love10-p2 <- art/video-src/ig/bench-ox-love10-p2.jpg
+ok bench-ox-love10-p1 7554475 bytes via file
+ok bench-ox-love10-p2 4925885 bytes via file
+done 2/2
