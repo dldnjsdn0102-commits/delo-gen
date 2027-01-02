@@ -31,7 +31,8 @@ jobs:
           mkdir -p ep$EP/raw; for d in /tmp/o/out/*nc$EP-*/; do cp $d*.wav ep$EP/raw/; done; cp /tmp/o/out/20261231-nc-open-113-118/y${EP}*.wav ep$EP/raw/ || true
           [ -f ep$EP/pick.sh ] && bash ep$EP/pick.sh
           bash ep$EP/prep.sh; bash ep$EP/mix.sh; bash lib34/build.sh $EP
-          if [[ $P == s* ]]; then python3 lib34/short/mk.py $EP; bash lib34/short/q.sh $EP${P#s}; ls -R send ep$EP | tail -40; F=$(ls ep$EP/short-${P#s}*.mp4 send/*${EP}${P#s}* 2>/dev/null)
+          if [[ $P == s* ]]; then [ -f ep$EP/shorts.py ] && python3 ep$EP/shorts.py; python3 lib34/short/mk.py $EP; bash lib34/short/q.sh $EP${P#s}
+            M=ep$EP/short-${P#s}.mp4; [ -f $M ] && python3 lib34/short/dyn.py $EP${P#s} $M ep$EP/dyn-${P#s}.mp4 || true; F=$(find ep$EP -name "short-${P#s}*.mp4" -o -name "dyn-${P#s}*.mp4")
           else bash ep$EP/q1.sh $P; F="ep$EP/s$P.mov eps/e${EP}s$P.wav eps/e${EP}s$P.t.json"; fi
           bash $GITHUB_WORKSPACE/g/tools/render/seal.sh /tmp/up $F; cp /tmp/log /tmp/l.txt; bash $GITHUB_WORKSPACE/g/tools/render/seal.sh /tmp/upl /tmp/l.txt
       - name: sealed log
