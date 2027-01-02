@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-tiger-love10-p1 <- art/video-src/ig/bench-tiger-love10-p1.jpg
+ - bench-tiger-love10-p2 <- art/video-src/ig/bench-tiger-love10-p2.jpg
+ok bench-tiger-love10-p1 6936453 bytes via file
+ok bench-tiger-love10-p2 6259550 bytes via file
+done 2/2
