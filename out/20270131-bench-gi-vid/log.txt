@@ -1,0 +1,6 @@
+model gemini-omni-1.2-flash | 2 videos | est ~$0.84
+ - bench-gi-manual-p1 <- art/video-src/ig/bench-gi-manual-p1.jpg
+ - bench-gi-manual-p2 <- art/video-src/ig/bench-gi-manual-p2.jpg
+ok bench-gi-manual-p1 6017470 bytes via file
+ok bench-gi-manual-p2 5885166 bytes via file
+done 2/2
