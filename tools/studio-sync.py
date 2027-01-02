@@ -174,16 +174,21 @@ def build():
     except Exception:cm=[]
     for x in cm:
         msg=x['commit']['message'].split('\n')[0];t=D.datetime.fromisoformat(x['commit']['author']['date'].replace('Z','+00:00')).astimezone(KST).strftime('%Y-%m-%d %H:%M')
-        m=re.match(r'(series1|series-school|series-wuxia)\s*:\s*(.+)',msg) or re.match(r'(game) (\d+)\s*:\s*(.+)',msg)
+        m=re.match(r'(series1|series-school|series-wuxia|series-noir|series-gamble|series-family|series-thriller)\s*:\s*(.+)',msg) or re.match(r'(game) (\d+)\s*:\s*(.+)',msg)
         if not m or t<lim or re.match(r'기록( |$)',m[2]):continue
         k=m[1] if m[1]!='game' else 'game'+m[2];cnt[k]=cnt.get(k,0)+1
         if cnt[k]<=2:feed.append([t,m[1],'' if m[1]!='game' else m[2],'','' if m[1]=='game' and m[3] in ST else m[2 if m[1]!='game' else 3][:80]] if m[1]!='game' or m[3] not in ST else [t,'game',m[2],m[3],''])
     idx['feed']=sorted(feed,reverse=True)[:60]
     # 웹툰 작가방
     ser=[]
-    for key,nm in(('series1','직장'),('series-school','학원물'),('series-wuxia','무협')):
+    for key,nm in(('series1','직장'),('series-school','학원물'),('series-wuxia','무협'),('series-noir','느와르'),('series-gamble','도박판'),('series-family','가족 복수극'),('series-thriller','공포')):
         b=f'pipe/nc/{key}';plot=rd(f'{b}/줄거리.md');rec=rd(f'{b}/기록.md')
         if not plot:continue
+        if key not in('series1','series-school','series-wuxia'):
+            if '대표에게 보여 줄 것:' not in '\n'.join(l for l in rec.split('\n')[:40] if '아직' not in l and '바꾼다' not in l):nm+='(검사 중)'
+            for q,h in(('인물','인물'),('게임','게임 방식')):
+                z=rd(f'{b}/{q}.md')
+                if z:plot+='\n\n---\n# '+h+'\n'+z
         ch=[]
         for f in sorted(glob.glob(f'{SRC}/{b}/대본-*.md')+glob.glob(f'{SRC}/{b}/번외대본-*.md')):
             x=open(f,encoding='utf8').read();s=parse_md(x);n=int(re.search(r'(\d+)\.md$',f)[1]);ex='번외' in f
